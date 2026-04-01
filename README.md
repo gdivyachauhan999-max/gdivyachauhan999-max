@@ -1,4 +1,35 @@
-## Hi there 👋
+# Hi 👋, I'm Divya Chauhan
+
+🎓 B.Tech CSE Student  
+💻 Passionate about DSA & Web Development  
+🚀 Currently doing 100 Days LeetCode Challenge  
+
+---
+
+## 🌱 Currently Learning
+- Data Structures & Algorithms  
+- Web Development  
+
+---
+
+## 💻 Skills
+- C++
+- Java
+- HTML, CSS  
+
+---
+
+## 🚀 Projects
+- 🔹 Coming Soon...
+
+---
+
+## 📫 Connect with me
+- 📧 Your Email Here  
+
+---
+
+✨ "Consistency is the key to success"
 
 <!--
 **gdivyachauhan999-max/gdivyachauhan999-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
