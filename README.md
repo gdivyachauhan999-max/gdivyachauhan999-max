@@ -25,7 +25,7 @@
 ---
 
 ## 📫 Connect with me
-- 📧 Your Email Here  
+- 📧 gdivyachauhan999@gmail.com
 
 ---
 
